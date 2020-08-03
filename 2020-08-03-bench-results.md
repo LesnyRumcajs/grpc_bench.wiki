@@ -1,5 +1,6 @@
 Benchmarked on: **Intel(R) Xeon(R) CPU E5-1650 v3 @ 3.50GHz, 32G RAM**
 
+Benchmark duration per suite: **120s**
 
 1 CPU Server
 ```
