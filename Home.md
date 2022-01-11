@@ -1,6 +1,8 @@
 Welcome to the **grpc_bench** wiki!
 
 ### Results ###
+[2022-01-11](https://github.com/LesnyRumcajs/grpc_bench/wiki/2022-01-11-bench-results)
+
 [2021-12-10](https://github.com/LesnyRumcajs/grpc_bench/wiki/2021-12-10-bench-results)
 
 [2021-08-30](https://github.com/LesnyRumcajs/grpc_bench/wiki/2021-08-30-bench-results)
