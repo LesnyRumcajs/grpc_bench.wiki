@@ -15,6 +15,8 @@ cfe3081 Wed, 16 Feb 2022 10:16:44 +0100 GitHub =akka update akka-* versions (#19
 
 **Note**: I had to disable `erlang` and `elixir` benches because I couldn't get them to build successfully.
 
+**Note**: It seems the `ghz` client is not able to generate sufficient load as before.
+
 1 CPU Server
 ```
 -----------------------------------------------------------------------------------------------------------------------------------------
